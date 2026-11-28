@@ -19,10 +19,11 @@ I fix bugs in open source developer tools and AI agent frameworks. Each PR says 
 
 ### Accepted upstream contributions
 
-22 merged pull requests in 12 open source projects so far.
+23 merged pull requests in 13 open source projects so far.
 
 | Project | What changed |
 |---|---|
+| [pytest](https://github.com/pytest-dev/pytest) | [#15433](https://github.com/pytest-dev/pytest/pull/15433) `monkeypatch.setenv(prepend=...)` now warns when the variable is set but empty, and a new `empty=` keyword lets the test choose the result |
 | [OWASP Nettacker](https://github.com/OWASP/Nettacker) | [#1867](https://github.com/OWASP/Nettacker/pull/1867) the API key message showed the port instead of the key · [#1866](https://github.com/OWASP/Nettacker/pull/1866) 67 missing Spanish translations |
 | [OWASP Cheat Sheet Series](https://github.com/OWASP/CheatSheetSeries) | [#2950](https://github.com/OWASP/CheatSheetSeries/pull/2950) two dead links in Mobile Application Security |
 | [Inspect AI](https://github.com/UKGovernmentBEIS/inspect_ai) (created by the UK AI Security Institute) | [#6555](https://github.com/UKGovernmentBEIS/inspect_ai/pull/6555), [#6649](https://github.com/UKGovernmentBEIS/inspect_ai/pull/6649) docs examples that still used a retired Gemini model |
@@ -36,7 +37,7 @@ I fix bugs in open source developer tools and AI agent frameworks. Each PR says 
 | [mloda-registry](https://github.com/mloda-ai/mloda-registry) (official plugins for mloda) | [#1618](https://github.com/mloda-ai/mloda-registry/pull/1618) pandas binning rejects complex source columns · [#1619](https://github.com/mloda-ai/mloda-registry/pull/1619) the docs check fails when two Python blocks in one guide define the same test name |
 | [Obtainium](https://github.com/ImranR98/Obtainium) | [#3503](https://github.com/ImranR98/Obtainium/pull/3503) 275 Spanish strings that were still in English |
 
-In review: pytest, ckan, eslint-config, mitmproxy, pylint, llama_index, protolint, kuttl and others.
+In review: ckan, eslint-config, mitmproxy, pylint, llama_index, protolint, kuttl and others.
 
 ### Take a look
 
