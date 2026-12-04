@@ -25,12 +25,13 @@
 
 <p align="center">
 <a href="https://github.com/Dio77799/knockfirst"><img src="assets/project-knockfirst.svg" width="49%" alt="knockfirst: open source alternatives to the apps you know, and their AI contribution rules" /></a>
+<a href="https://github.com/Dio77799/subraya"><img src="assets/project-subraya.svg" width="49%" alt="subraya: a few of your book highlights every day, spaced with FSRS, offline" /></a>
 <a href="https://github.com/Dio77799/agi-ladder"><img src="assets/project-agi-ladder.svg" width="49%" alt="agi-ladder: from your first prompt to an organization of agents, in five free levels" /></a>
 <a href="https://github.com/Dio77799/sound-stickers"><img src="assets/project-sound-stickers.svg" width="49%" alt="sound-stickers: WhatsApp stickers with their own sound, made in the browser" /></a>
 <a href="https://github.com/Dio77799/resumidor-videos"><img src="assets/project-resumidor-videos.svg" width="49%" alt="resumidor-videos: videos and audio into study notes, 100% local" /></a>
 </p>
 
-<p align="center"><sub>Try them: <a href="https://dio77799.github.io/knockfirst/">knockfirst directory</a> · <a href="https://dio77799.github.io/agi-ladder/">agi-ladder guide</a> · <a href="https://dio77799.github.io/sound-stickers/">sound-stickers</a> · <a href="https://dio77799.github.io/portafolio/">my retro desktop portfolio</a></sub></p>
+<p align="center"><sub>Try them: <a href="https://dio77799.github.io/knockfirst/">knockfirst directory</a> · <a href="https://github.com/Dio77799/subraya/releases/latest">subraya app</a> · <a href="https://dio77799.github.io/agi-ladder/">agi-ladder guide</a> · <a href="https://dio77799.github.io/sound-stickers/">sound-stickers</a> · <a href="https://dio77799.github.io/portafolio/">my retro desktop portfolio</a></sub></p>
 
 
 <p align="center"><sub>More I built: <a href="https://dio77799.github.io/ruta-neta/">ruta-neta</a> (real net pay for rideshare drivers) · <a href="https://dio77799.github.io/neon-coast-brawler/">neon-coast-brawler</a> (synthwave beat 'em up, drawn in code) · <a href="https://github.com/Dio77799/eva-agente-local">eva-agente-local</a> (personal local agent) · <a href="https://github.com/Dio77799/orbita-kanban">orbita-kanban</a> · <a href="https://github.com/Dio77799/MP3">MP3</a> · <a href="https://dio77799.github.io/el-misterio-de-alina/">el-misterio-de-alina</a></sub></p>

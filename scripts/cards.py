@@ -145,6 +145,9 @@ ICONS = {
     "knockfirst": (["....kkkk....", "...kddddk...", "..kddddddk..", "..kdddddddk.", "..kddddsddk.",
                     "..kdddddddk.", "..kddddddk..", "..kddddddk..", "..kddddddk..", "kkkkkkkkkkkk"],
                    {"k": PINK, "d": "#5a1d5e", "s": SUN}),
+    "subraya": (["............", ".wwwwwwwwww.", "............", "ssssssssssss", "sggggggggggs",
+                 "ssssssssssss", "............", ".wwwwwww....", "............", "............"],
+                {"w": TEXT, "s": SUN, "g": "#2e6b5e"}),
     "agi-ladder": ([".t........t.", ".tttttttttt.", ".t........t.", ".t........t.", ".tttttttttt.",
                     ".t........t.", ".t........t.", ".tttttttttt.", ".t........t.", ".t........t."],
                    {"t": TEAL}),
@@ -195,6 +198,8 @@ def support_card():
 PROJECTS = [
     ("knockfirst", ["Open source alternatives to the apps", "you know, and their AI contribution rules."],
      "LIVE DIRECTORY", PINK),
+    ("subraya", ["A few of your book highlights every day,", "spaced with FSRS. Offline, nothing uploaded."],
+     "ANDROID + DESKTOP", SUN),
     ("agi-ladder", ["From your first prompt to an organization", "of agents, in five free levels."],
      "FREE GUIDE", TEAL),
     ("sound-stickers", ["WhatsApp stickers with their own sound,", "made in the browser, nothing uploaded."],
