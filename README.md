@@ -34,6 +34,7 @@
 
 
 <p align="center"><sub>More I built: <a href="https://dio77799.github.io/ruta-neta/">ruta-neta</a> (real net pay for rideshare drivers) · <a href="https://dio77799.github.io/neon-coast-brawler/">neon-coast-brawler</a> (synthwave beat 'em up, drawn in code) · <a href="https://github.com/Dio77799/eva-agente-local">eva-agente-local</a> (personal local agent) · <a href="https://github.com/Dio77799/orbita-kanban">orbita-kanban</a> · <a href="https://github.com/Dio77799/MP3">MP3</a> · <a href="https://dio77799.github.io/el-misterio-de-alina/">el-misterio-de-alina</a></sub></p>
+
 ### > Contributed to
 
 <p align="center">
