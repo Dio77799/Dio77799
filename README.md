@@ -51,6 +51,11 @@ In review: ckan, eslint-config, mitmproxy, pylint, llama_index, protolint, kuttl
 | [MP3](https://github.com/Dio77799/MP3) | Web music player with play and pause, seek bar and track navigation. Plain HTML, CSS and JavaScript. |
 | [portafolio](https://github.com/Dio77799/portafolio) | My portfolio as a retro desktop, with windows, themes and mini games. [Open it](https://dio77799.github.io/portafolio/) |
 
+### Support my work
+
+knockfirst, agi-ladder and everything else here are free. If one of them saved you time, you can buy me a coffee on
+[PayPal](https://paypal.me/Dio77799). GitHub Sponsors does not pay out in Honduras yet, so this is the way that reaches me.
+
 ### What I work on
 
 | Area | Focus |
