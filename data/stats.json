@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-03",
- "contributions_year": 1045,
- "prs_opened": 117,
+ "updated": "2026-12-04",
+ "contributions_year": 1046,
+ "prs_opened": 60,
  "merged_upstream": 31,
  "open_upstream": 14,
  "projects": [
   {
    "repo": "krahets/hello-algo",
    "owner": "krahets",
-   "stars": 133027,
+   "stars": 133026,
    "merged": 1,
    "last": "2026-11-23T17:26:35Z"
   },
