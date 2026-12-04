@@ -1,0 +1,128 @@
+{
+ "updated": "2026-12-03",
+ "contributions_year": 1045,
+ "prs_opened": 117,
+ "merged_upstream": 31,
+ "open_upstream": 14,
+ "projects": [
+  {
+   "repo": "krahets/hello-algo",
+   "owner": "krahets",
+   "stars": 133027,
+   "merged": 1,
+   "last": "2026-11-23T17:26:35Z"
+  },
+  {
+   "repo": "OWASP/CheatSheetSeries",
+   "owner": "OWASP",
+   "stars": 34316,
+   "merged": 1,
+   "last": "2026-11-12T09:48:00Z"
+  },
+  {
+   "repo": "ImranR98/Obtainium",
+   "owner": "ImranR98",
+   "stars": 22240,
+   "merged": 1,
+   "last": "2026-11-23T02:17:48Z"
+  },
+  {
+   "repo": "k2-fsa/sherpa-onnx",
+   "owner": "k2-fsa",
+   "stars": 16421,
+   "merged": 1,
+   "last": "2026-12-03T03:29:10Z"
+  },
+  {
+   "repo": "pytest-dev/pytest",
+   "owner": "pytest-dev",
+   "stars": 14867,
+   "merged": 1,
+   "last": "2026-11-28T19:31:31Z"
+  },
+  {
+   "repo": "OWASP/Nettacker",
+   "owner": "OWASP",
+   "stars": 5781,
+   "merged": 2,
+   "last": "2026-11-12T12:35:28Z"
+  },
+  {
+   "repo": "UKGovernmentBEIS/inspect_ai",
+   "owner": "UKGovernmentBEIS",
+   "stars": 3410,
+   "merged": 2,
+   "last": "2026-11-19T18:39:41Z"
+  },
+  {
+   "repo": "CrossGL/crosstl",
+   "owner": "CrossGL",
+   "stars": 2694,
+   "merged": 1,
+   "last": "2026-11-21T18:52:06Z"
+  },
+  {
+   "repo": "flyerhq/flutter_chat_ui",
+   "owner": "flyerhq",
+   "stars": 2384,
+   "merged": 2,
+   "last": "2026-11-29T22:30:21Z"
+  },
+  {
+   "repo": "kudobuilder/kuttl",
+   "owner": "kudobuilder",
+   "stars": 829,
+   "merged": 1,
+   "last": "2026-12-02T20:07:19Z"
+  },
+  {
+   "repo": "corvus-gateway/corvus",
+   "owner": "corvus-gateway",
+   "stars": 60,
+   "merged": 1,
+   "last": "2026-12-02T06:27:43Z"
+  },
+  {
+   "repo": "cubrid-lab/sqlalchemy-cubrid",
+   "owner": "cubrid-lab",
+   "stars": 41,
+   "merged": 5,
+   "last": "2026-11-28T00:05:02Z"
+  },
+  {
+   "repo": "cubrid-lab/cubrid-cookbook-python",
+   "owner": "cubrid-lab",
+   "stars": 29,
+   "merged": 3,
+   "last": "2026-11-29T00:00:31Z"
+  },
+  {
+   "repo": "CommandLineCoding/Elephant",
+   "owner": "CommandLineCoding",
+   "stars": 14,
+   "merged": 2,
+   "last": "2026-11-30T06:59:46Z"
+  },
+  {
+   "repo": "mloda-ai/mloda-registry",
+   "owner": "mloda-ai",
+   "stars": 6,
+   "merged": 2,
+   "last": "2026-11-23T12:56:39Z"
+  },
+  {
+   "repo": "RogueAlg0/taken",
+   "owner": "RogueAlg0",
+   "stars": 2,
+   "merged": 4,
+   "last": "2026-11-30T12:45:12Z"
+  },
+  {
+   "repo": "cschmertz/deptime",
+   "owner": "cschmertz",
+   "stars": 0,
+   "merged": 1,
+   "last": "2026-11-21T13:21:30Z"
+  }
+ ]
+}

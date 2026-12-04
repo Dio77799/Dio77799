@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="150" viewBox="0 0 880 150" role="img" aria-label="Support my work. Everything here is free and stays free: the tools, the guides, the fixes sent upstream. Donations buy time for the next one. GitHub Sponsors does not pay out in Honduras yet, so PayPal is the way that reaches me. One coffee helps more than you think.">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#150a33"/><stop offset="1" stop-color="#0d1117"/></linearGradient><linearGradient id="sun" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffe27a"/><stop offset="0.5" stop-color="#ff8a5b"/><stop offset="1" stop-color="#ff3f8e"/></linearGradient></defs>
+<rect x="1" y="1" width="878" height="148" rx="14" fill="url(#bg)" stroke="#30254a" stroke-width="2"/>
+<text x="28" y="38" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" font-weight="700" fill="#3ee6d4" text-anchor="start" letter-spacing="2">&gt; SUPPORT MY WORK</text>
+<text x="28" y="72" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#eef1f6" text-anchor="start" >Everything here is free and stays free: the tools, the guides, the fixes sent upstream.</text>
+<text x="28" y="94" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#9aa3b5" text-anchor="start" >Donations buy time for the next one. GitHub Sponsors does not pay out in Honduras yet,</text>
+<text x="28" y="116" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#9aa3b5" text-anchor="start" >so PayPal is the way that reaches me. One coffee helps more than you think.</text>
+<rect x="28" y="128" width="200" height="4" rx="2" fill="url(#sun)"/>
+</svg>
