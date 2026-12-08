@@ -1,70 +1,77 @@
 {
- "updated": "2026-12-07",
- "contributions_year": 1164,
+ "updated": "2026-12-08",
+ "contributions_year": 1168,
  "prs_opened": 80,
- "merged_upstream": 37,
- "open_upstream": 17,
+ "merged_upstream": 40,
+ "open_upstream": 14,
  "projects": [
   {
    "repo": "krahets/hello-algo",
    "owner": "krahets",
-   "stars": 133160,
+   "stars": 133200,
    "merged": 1,
    "last": "2026-11-23T17:26:35Z"
   },
   {
    "repo": "freeCodeCamp/devdocs",
    "owner": "freeCodeCamp",
-   "stars": 39700,
+   "stars": 39703,
    "merged": 1,
    "last": "2026-12-06T08:31:34Z"
   },
   {
    "repo": "OWASP/CheatSheetSeries",
    "owner": "OWASP",
-   "stars": 34356,
+   "stars": 34379,
    "merged": 1,
    "last": "2026-11-12T09:48:00Z"
   },
   {
    "repo": "ImranR98/Obtainium",
    "owner": "ImranR98",
-   "stars": 22363,
+   "stars": 22384,
    "merged": 1,
    "last": "2026-11-23T02:17:48Z"
   },
   {
    "repo": "k2-fsa/sherpa-onnx",
    "owner": "k2-fsa",
-   "stars": 16489,
+   "stars": 16519,
    "merged": 1,
    "last": "2026-12-03T03:29:10Z"
   },
   {
    "repo": "pytest-dev/pytest",
    "owner": "pytest-dev",
-   "stars": 14926,
+   "stars": 14949,
    "merged": 1,
    "last": "2026-11-28T19:31:31Z"
   },
   {
    "repo": "OWASP/Nettacker",
    "owner": "OWASP",
-   "stars": 5789,
+   "stars": 5792,
    "merged": 2,
    "last": "2026-11-12T12:35:28Z"
   },
   {
+   "repo": "embeddings-benchmark/mteb",
+   "owner": "embeddings-benchmark",
+   "stars": 3531,
+   "merged": 1,
+   "last": "2026-12-07T23:02:49Z"
+  },
+  {
    "repo": "UKGovernmentBEIS/inspect_ai",
    "owner": "UKGovernmentBEIS",
-   "stars": 3448,
+   "stars": 3471,
    "merged": 2,
    "last": "2026-11-19T18:39:41Z"
   },
   {
    "repo": "CrossGL/crosstl",
    "owner": "CrossGL",
-   "stars": 2674,
+   "stars": 2667,
    "merged": 1,
    "last": "2026-11-21T18:52:06Z"
   },
@@ -76,6 +83,13 @@
    "last": "2026-11-29T22:30:21Z"
   },
   {
+   "repo": "VirtusLab/git-machete",
+   "owner": "VirtusLab",
+   "stars": 1151,
+   "merged": 1,
+   "last": "2026-12-07T21:54:54Z"
+  },
+  {
    "repo": "kudobuilder/kuttl",
    "owner": "kudobuilder",
    "stars": 828,
@@ -83,9 +97,16 @@
    "last": "2026-12-02T20:07:19Z"
   },
   {
+   "repo": "open-spaced-repetition/awesome-fsrs",
+   "owner": "open-spaced-repetition",
+   "stars": 793,
+   "merged": 1,
+   "last": "2026-12-08T03:34:41Z"
+  },
+  {
    "repo": "corvus-gateway/corvus",
    "owner": "corvus-gateway",
-   "stars": 67,
+   "stars": 68,
    "merged": 3,
    "last": "2026-12-06T06:35:25Z"
   },
