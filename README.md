@@ -8,7 +8,7 @@
 
 </div>
 
-<img src="assets/stats.svg" width="100%" alt="31 PRs merged upstream in 17 open source projects, 1,045 contributions this year, 14 PRs in review" />
+<img src="assets/stats.svg" width="100%" alt="Open source stats, updated every day: PRs merged upstream, open source projects, contributions this year and PRs in review" />
 
 <img src="assets/support.svg" width="100%" alt="Support my work: everything here is free. GitHub Sponsors does not pay out in Honduras yet, so PayPal is the way that reaches me." />
 
@@ -65,6 +65,7 @@ I fix bugs in open source developer tools and AI agent frameworks. Each PR says 
 
 | Project | What changed |
 |---|---|
+|---|---|
 | [pytest](https://github.com/pytest-dev/pytest) | [#15433](https://github.com/pytest-dev/pytest/pull/15433) `monkeypatch.setenv(prepend=...)` now warns when the variable is set but empty, and a new `empty=` keyword lets the test choose the result |
 | [Elephant](https://github.com/CommandLineCoding/Elephant) (private messenger) | [#469](https://github.com/CommandLineCoding/Elephant/pull/469) the server can export what it keeps about you · [#482](https://github.com/CommandLineCoding/Elephant/pull/482) the app exports your chats and account data |
 | [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) (offline speech toolkit) | [#4376](https://github.com/k2-fsa/sherpa-onnx/pull/4376) the English TTS Python examples now normalize numbers and dates with `english_tn.fst` |
@@ -82,7 +83,11 @@ I fix bugs in open source developer tools and AI agent frameworks. Each PR says 
 | [hello-algo](https://github.com/krahets/hello-algo) (data structures and algorithms book) | [#2026](https://github.com/krahets/hello-algo/pull/2026) the Dart open addressing hash map no longer loops forever when every bucket is a deleted one |
 | [mloda-registry](https://github.com/mloda-ai/mloda-registry) (official plugins for mloda) | [#1618](https://github.com/mloda-ai/mloda-registry/pull/1618) pandas binning rejects complex source columns · [#1619](https://github.com/mloda-ai/mloda-registry/pull/1619) the docs check fails when two Python blocks in one guide define the same test name |
 | [Obtainium](https://github.com/ImranR98/Obtainium) | [#3503](https://github.com/ImranR98/Obtainium/pull/3503) 275 Spanish strings that were still in English |
+
+**Projects I built**
+
 | Project | What it is |
+|---|---|
 | [agi-ladder](https://github.com/Dio77799/agi-ladder) | A free path from your first prompt to an organization of agents, in five levels, with lessons, prompts to copy, skills and a quiz to find your level. [Open the guide](https://dio77799.github.io/agi-ladder/) |
 | [sound-stickers](https://github.com/Dio77799/sound-stickers) | Makes a WhatsApp ready sticker and the short sound that goes with it, in the browser, with nothing uploaded. [Try it](https://dio77799.github.io/sound-stickers/) |
 | [resumidor-videos](https://github.com/Dio77799/resumidor-videos) | Turns videos, audio or transcripts into Markdown study notes. Runs 100% local with Ollama and faster whisper, or with your own API key. |
@@ -90,7 +95,11 @@ I fix bugs in open source developer tools and AI agent frameworks. Each PR says 
 | [orbita-kanban](https://github.com/Dio77799/orbita-kanban) | Kanban board with WIP limits per column and flow metrics (cycle time, lead time). Plain HTML, CSS and JS, no dependencies. |
 | [MP3](https://github.com/Dio77799/MP3) | Web music player with play and pause, seek bar and track navigation. Plain HTML, CSS and JavaScript. |
 | [portafolio](https://github.com/Dio77799/portafolio) | My portfolio as a retro desktop, with windows, themes and mini games. [Open it](https://dio77799.github.io/portafolio/) |
+
+**What I work on**
+
 | Area | Focus |
+|---|---|
 | Software development | Web and mobile apps, ERP and management systems |
 | AI and automation | Local LLMs, agents and workflow automation |
 | Cybersecurity | Defensive security, phishing awareness, network auditing in personal labs |
