@@ -88,6 +88,7 @@ I fix bugs in open source developer tools and AI agent frameworks. Each PR says 
 
 | Project | What it is |
 |---|---|
+| [top-github-users-honduras](https://github.com/Dio77799/top-github-users-honduras) | Top GitHub users in Honduras, ranked by merged open source PRs, stars and code reviews instead of commit counts. Profiles, cities, languages and the projects made in Honduras. [See the ranking](https://dio77799.github.io/top-github-users-honduras/) |
 | [agi-ladder](https://github.com/Dio77799/agi-ladder) | A free path from your first prompt to an organization of agents, in five levels, with lessons, prompts to copy, skills and a quiz to find your level. [Open the guide](https://dio77799.github.io/agi-ladder/) |
 | [sound-stickers](https://github.com/Dio77799/sound-stickers) | Makes a WhatsApp ready sticker and the short sound that goes with it, in the browser, with nothing uploaded. [Try it](https://dio77799.github.io/sound-stickers/) |
 | [resumidor-videos](https://github.com/Dio77799/resumidor-videos) | Turns videos, audio or transcripts into Markdown study notes. Runs 100% local with Ollama and faster whisper, or with your own API key. |
