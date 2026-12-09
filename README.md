@@ -103,7 +103,6 @@ I fix bugs in open source developer tools and AI agent frameworks. Each PR says 
 - Informatics student in Honduras, freelance developer: web and mobile apps, business systems and Odoo ERP migrations with Honduran fiscal localization.
 - Internship in agentic AI and automation.
 - Cybersecurity student focused on defense. I rebuild attacks in personal labs to understand them and explain how to stop them. <a href="https://labs.hackthebox.com/achievement/machine/3335058/909"><img src="https://img.shields.io/badge/Hack%20The%20Box-Checkpoint%20pwned-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black" alt="Hack The Box: Checkpoint pwned" /></a>
-- Owner of two student communities, [Informática Administrativa UNAH](https://github.com/informatica-administrativa-unah) and [CEUTEC Ingeniería en Informática](https://github.com/CEUTEC-Ingenieria-en-Informatica): free courses with exercises that check themselves. Run by students, not official university accounts.
 
 <p>
   <img src="https://skillicons.dev/icons?i=py,js,ts,cs,dart,flutter,html,css&theme=dark" alt="Languages" /><br />
