@@ -1,56 +1,56 @@
 {
  "updated": "2026-12-09",
- "contributions_year": 1216,
- "prs_opened": 85,
- "merged_upstream": 41,
- "open_upstream": 16,
+ "contributions_year": 1224,
+ "prs_opened": 148,
+ "merged_upstream": 42,
+ "open_upstream": 17,
  "projects": [
   {
    "repo": "krahets/hello-algo",
    "owner": "krahets",
-   "stars": 133228,
+   "stars": 133232,
    "merged": 1,
    "last": "2026-11-23T17:26:35Z"
   },
   {
    "repo": "freeCodeCamp/devdocs",
    "owner": "freeCodeCamp",
-   "stars": 39708,
+   "stars": 39706,
    "merged": 1,
    "last": "2026-12-06T08:31:34Z"
   },
   {
    "repo": "OWASP/CheatSheetSeries",
    "owner": "OWASP",
-   "stars": 34388,
+   "stars": 34391,
    "merged": 1,
    "last": "2026-11-12T09:48:00Z"
   },
   {
    "repo": "ImranR98/Obtainium",
    "owner": "ImranR98",
-   "stars": 22424,
+   "stars": 22434,
    "merged": 1,
    "last": "2026-11-23T02:17:48Z"
   },
   {
    "repo": "k2-fsa/sherpa-onnx",
    "owner": "k2-fsa",
-   "stars": 16535,
+   "stars": 16542,
    "merged": 1,
    "last": "2026-12-03T03:29:10Z"
   },
   {
    "repo": "pytest-dev/pytest",
    "owner": "pytest-dev",
-   "stars": 14951,
+   "stars": 14949,
    "merged": 1,
    "last": "2026-11-28T19:31:31Z"
   },
   {
    "repo": "OWASP/Nettacker",
    "owner": "OWASP",
-   "stars": 5795,
+   "stars": 5796,
    "merged": 2,
    "last": "2026-11-12T12:35:28Z"
   },
@@ -64,14 +64,14 @@
   {
    "repo": "UKGovernmentBEIS/inspect_ai",
    "owner": "UKGovernmentBEIS",
-   "stars": 3486,
+   "stars": 3488,
    "merged": 2,
    "last": "2026-11-19T18:39:41Z"
   },
   {
    "repo": "CrossGL/crosstl",
    "owner": "CrossGL",
-   "stars": 2664,
+   "stars": 2663,
    "merged": 1,
    "last": "2026-11-21T18:52:06Z"
   },
@@ -137,6 +137,13 @@
    "stars": 14,
    "merged": 2,
    "last": "2026-11-30T06:59:46Z"
+  },
+  {
+   "repo": "version-fox/vfox-python",
+   "owner": "version-fox",
+   "stars": 13,
+   "merged": 1,
+   "last": "2026-12-10T03:37:13Z"
   },
   {
    "repo": "mloda-ai/mloda-registry",
