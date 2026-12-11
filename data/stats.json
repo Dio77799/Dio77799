@@ -1,86 +1,100 @@
 {
- "updated": "2026-12-10",
- "contributions_year": 1356,
- "prs_opened": 158,
- "merged_upstream": 45,
- "open_upstream": 20,
+ "updated": "2026-12-11",
+ "contributions_year": 1362,
+ "prs_opened": 95,
+ "merged_upstream": 48,
+ "open_upstream": 19,
  "projects": [
   {
    "repo": "krahets/hello-algo",
    "owner": "krahets",
-   "stars": 133257,
+   "stars": 133266,
    "merged": 1,
    "last": "2026-11-23T17:26:35Z"
   },
   {
    "repo": "freeCodeCamp/devdocs",
    "owner": "freeCodeCamp",
-   "stars": 39708,
+   "stars": 39710,
    "merged": 1,
    "last": "2026-12-06T08:31:34Z"
   },
   {
    "repo": "OWASP/CheatSheetSeries",
    "owner": "OWASP",
-   "stars": 34404,
+   "stars": 34422,
    "merged": 1,
    "last": "2026-11-12T09:48:00Z"
   },
   {
    "repo": "ImranR98/Obtainium",
    "owner": "ImranR98",
-   "stars": 22481,
+   "stars": 22503,
    "merged": 1,
    "last": "2026-11-23T02:17:48Z"
   },
   {
    "repo": "k2-fsa/sherpa-onnx",
    "owner": "k2-fsa",
-   "stars": 16567,
+   "stars": 16584,
    "merged": 1,
    "last": "2026-12-03T03:29:10Z"
   },
   {
    "repo": "pytest-dev/pytest",
    "owner": "pytest-dev",
-   "stars": 14955,
+   "stars": 14963,
    "merged": 1,
    "last": "2026-11-28T19:31:31Z"
   },
   {
+   "repo": "Kunzisoft/KeePassDX",
+   "owner": "Kunzisoft",
+   "stars": 7881,
+   "merged": 1,
+   "last": "2026-12-11T17:44:09Z"
+  },
+  {
    "repo": "OWASP/Nettacker",
    "owner": "OWASP",
-   "stars": 5798,
+   "stars": 5800,
    "merged": 2,
    "last": "2026-11-12T12:35:28Z"
   },
   {
    "repo": "embeddings-benchmark/mteb",
    "owner": "embeddings-benchmark",
-   "stars": 3536,
+   "stars": 3535,
    "merged": 1,
    "last": "2026-12-07T23:02:49Z"
   },
   {
    "repo": "UKGovernmentBEIS/inspect_ai",
    "owner": "UKGovernmentBEIS",
-   "stars": 3498,
+   "stars": 3507,
    "merged": 2,
    "last": "2026-11-19T18:39:41Z"
   },
   {
    "repo": "CrossGL/crosstl",
    "owner": "CrossGL",
-   "stars": 2661,
+   "stars": 2659,
    "merged": 1,
    "last": "2026-11-21T18:52:06Z"
   },
   {
    "repo": "flyerhq/flutter_chat_ui",
    "owner": "flyerhq",
-   "stars": 2386,
+   "stars": 2385,
    "merged": 2,
    "last": "2026-11-29T22:30:21Z"
+  },
+  {
+   "repo": "PHPantom-dev/phpantom_lsp",
+   "owner": "PHPantom-dev",
+   "stars": 1377,
+   "merged": 1,
+   "last": "2026-12-11T04:45:25Z"
   },
   {
    "repo": "VirtusLab/git-machete",
@@ -104,9 +118,16 @@
    "last": "2026-12-08T03:34:41Z"
   },
   {
+   "repo": "espresso3389/pdfrx",
+   "owner": "espresso3389",
+   "stars": 288,
+   "merged": 1,
+   "last": "2026-12-11T02:56:50Z"
+  },
+  {
    "repo": "corvus-gateway/corvus",
    "owner": "corvus-gateway",
-   "stars": 96,
+   "stars": 188,
    "merged": 3,
    "last": "2026-12-06T06:35:25Z"
   },
