@@ -1,49 +1,49 @@
 {
  "updated": "2026-12-10",
- "contributions_year": 1352,
- "prs_opened": 93,
- "merged_upstream": 44,
- "open_upstream": 21,
+ "contributions_year": 1356,
+ "prs_opened": 158,
+ "merged_upstream": 45,
+ "open_upstream": 20,
  "projects": [
   {
    "repo": "krahets/hello-algo",
    "owner": "krahets",
-   "stars": 133252,
+   "stars": 133257,
    "merged": 1,
    "last": "2026-11-23T17:26:35Z"
   },
   {
    "repo": "freeCodeCamp/devdocs",
    "owner": "freeCodeCamp",
-   "stars": 39705,
+   "stars": 39708,
    "merged": 1,
    "last": "2026-12-06T08:31:34Z"
   },
   {
    "repo": "OWASP/CheatSheetSeries",
    "owner": "OWASP",
-   "stars": 34399,
+   "stars": 34404,
    "merged": 1,
    "last": "2026-11-12T09:48:00Z"
   },
   {
    "repo": "ImranR98/Obtainium",
    "owner": "ImranR98",
-   "stars": 22469,
+   "stars": 22481,
    "merged": 1,
    "last": "2026-11-23T02:17:48Z"
   },
   {
    "repo": "k2-fsa/sherpa-onnx",
    "owner": "k2-fsa",
-   "stars": 16561,
+   "stars": 16567,
    "merged": 1,
    "last": "2026-12-03T03:29:10Z"
   },
   {
    "repo": "pytest-dev/pytest",
    "owner": "pytest-dev",
-   "stars": 14954,
+   "stars": 14955,
    "merged": 1,
    "last": "2026-11-28T19:31:31Z"
   },
@@ -64,14 +64,14 @@
   {
    "repo": "UKGovernmentBEIS/inspect_ai",
    "owner": "UKGovernmentBEIS",
-   "stars": 3496,
+   "stars": 3498,
    "merged": 2,
    "last": "2026-11-19T18:39:41Z"
   },
   {
    "repo": "CrossGL/crosstl",
    "owner": "CrossGL",
-   "stars": 2662,
+   "stars": 2661,
    "merged": 1,
    "last": "2026-11-21T18:52:06Z"
   },
@@ -106,7 +106,7 @@
   {
    "repo": "corvus-gateway/corvus",
    "owner": "corvus-gateway",
-   "stars": 85,
+   "stars": 96,
    "merged": 3,
    "last": "2026-12-06T06:35:25Z"
   },
@@ -128,8 +128,8 @@
    "repo": "cubrid-lab/cubrid-cookbook-python",
    "owner": "cubrid-lab",
    "stars": 29,
-   "merged": 3,
-   "last": "2026-11-29T00:00:31Z"
+   "merged": 4,
+   "last": "2026-12-11T00:06:07Z"
   },
   {
    "repo": "CommandLineCoding/Elephant",
