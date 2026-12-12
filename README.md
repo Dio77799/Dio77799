@@ -21,6 +21,10 @@
 
 <p align="center"><sub>Write your GitHub name in the PayPal note and you go into the supporters list below.</sub></p>
 
+### > Work with me
+
+I'm open to remote work, contract or full time. I fix bugs and ship small features in Python, Go, TypeScript and Flutter, each with a test that fails without the change. My merged PRs are listed below. Reach me on [LinkedIn](https://www.linkedin.com/in/james-vel%C3%A1squez-8150b6383/).
+
 ### > Projects
 
 <p align="center">
