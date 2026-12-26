@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "contributions_year": 1425,
  "prs_opened": 126,
  "merged_upstream": 75,
@@ -8,63 +8,63 @@
   {
    "repo": "krahets/hello-algo",
    "owner": "krahets",
-   "stars": 133598,
+   "stars": 133609,
    "merged": 1,
    "last": "2026-11-23T17:26:35Z"
   },
   {
    "repo": "freeCodeCamp/devdocs",
    "owner": "freeCodeCamp",
-   "stars": 39752,
+   "stars": 39755,
    "merged": 1,
    "last": "2026-12-06T08:31:34Z"
   },
   {
    "repo": "OWASP/CheatSheetSeries",
    "owner": "OWASP",
-   "stars": 34632,
+   "stars": 34644,
    "merged": 1,
    "last": "2026-11-12T09:48:00Z"
   },
   {
    "repo": "ImranR98/Obtainium",
    "owner": "ImranR98",
-   "stars": 23051,
+   "stars": 23100,
    "merged": 1,
    "last": "2026-11-23T02:17:48Z"
   },
   {
    "repo": "k2-fsa/sherpa-onnx",
    "owner": "k2-fsa",
-   "stars": 16882,
+   "stars": 16903,
    "merged": 1,
    "last": "2026-12-03T03:29:10Z"
   },
   {
    "repo": "pytest-dev/pytest",
    "owner": "pytest-dev",
-   "stars": 15042,
+   "stars": 15054,
    "merged": 1,
    "last": "2026-11-28T19:31:31Z"
   },
   {
    "repo": "Kunzisoft/KeePassDX",
    "owner": "Kunzisoft",
-   "stars": 7984,
+   "stars": 7986,
    "merged": 1,
    "last": "2026-12-11T17:44:09Z"
   },
   {
    "repo": "OWASP/Nettacker",
    "owner": "OWASP",
-   "stars": 5846,
+   "stars": 5848,
    "merged": 2,
    "last": "2026-11-12T12:35:28Z"
   },
   {
    "repo": "UKGovernmentBEIS/inspect_ai",
    "owner": "UKGovernmentBEIS",
-   "stars": 3649,
+   "stars": 3666,
    "merged": 2,
    "last": "2026-11-19T18:39:41Z"
   },
@@ -113,7 +113,7 @@
   {
    "repo": "open-spaced-repetition/awesome-fsrs",
    "owner": "open-spaced-repetition",
-   "stars": 807,
+   "stars": 809,
    "merged": 1,
    "last": "2026-12-08T03:34:41Z"
   },
@@ -134,14 +134,14 @@
   {
    "repo": "corvus-gateway/corvus",
    "owner": "corvus-gateway",
-   "stars": 461,
+   "stars": 489,
    "merged": 9,
    "last": "2026-12-23T09:16:40Z"
   },
   {
    "repo": "brekkylab/ailoy",
    "owner": "brekkylab",
-   "stars": 340,
+   "stars": 342,
    "merged": 2,
    "last": "2026-12-15T06:05:29Z"
   },
@@ -155,7 +155,7 @@
   {
    "repo": "argon-lab/argon",
    "owner": "argon-lab",
-   "stars": 185,
+   "stars": 186,
    "merged": 3,
    "last": "2026-12-13T15:21:10Z"
   },
