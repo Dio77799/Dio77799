@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "contributions_year": 1425,
  "prs_opened": 126,
  "merged_upstream": 75,
@@ -8,70 +8,70 @@
   {
    "repo": "krahets/hello-algo",
    "owner": "krahets",
-   "stars": 133609,
+   "stars": 133619,
    "merged": 1,
    "last": "2026-11-23T17:26:35Z"
   },
   {
    "repo": "freeCodeCamp/devdocs",
    "owner": "freeCodeCamp",
-   "stars": 39755,
+   "stars": 39758,
    "merged": 1,
    "last": "2026-12-06T08:31:34Z"
   },
   {
    "repo": "OWASP/CheatSheetSeries",
    "owner": "OWASP",
-   "stars": 34644,
+   "stars": 34658,
    "merged": 1,
    "last": "2026-11-12T09:48:00Z"
   },
   {
    "repo": "ImranR98/Obtainium",
    "owner": "ImranR98",
-   "stars": 23100,
+   "stars": 23143,
    "merged": 1,
    "last": "2026-11-23T02:17:48Z"
   },
   {
    "repo": "k2-fsa/sherpa-onnx",
    "owner": "k2-fsa",
-   "stars": 16903,
+   "stars": 16919,
    "merged": 1,
    "last": "2026-12-03T03:29:10Z"
   },
   {
    "repo": "pytest-dev/pytest",
    "owner": "pytest-dev",
-   "stars": 15054,
+   "stars": 15072,
    "merged": 1,
    "last": "2026-11-28T19:31:31Z"
   },
   {
    "repo": "Kunzisoft/KeePassDX",
    "owner": "Kunzisoft",
-   "stars": 7986,
+   "stars": 7997,
    "merged": 1,
    "last": "2026-12-11T17:44:09Z"
   },
   {
    "repo": "OWASP/Nettacker",
    "owner": "OWASP",
-   "stars": 5848,
+   "stars": 5850,
    "merged": 2,
    "last": "2026-11-12T12:35:28Z"
   },
   {
    "repo": "UKGovernmentBEIS/inspect_ai",
    "owner": "UKGovernmentBEIS",
-   "stars": 3666,
+   "stars": 3683,
    "merged": 2,
    "last": "2026-11-19T18:39:41Z"
   },
   {
    "repo": "embeddings-benchmark/mteb",
    "owner": "embeddings-benchmark",
-   "stars": 3555,
+   "stars": 3557,
    "merged": 1,
    "last": "2026-12-07T23:02:49Z"
   },
@@ -113,7 +113,7 @@
   {
    "repo": "open-spaced-repetition/awesome-fsrs",
    "owner": "open-spaced-repetition",
-   "stars": 809,
+   "stars": 810,
    "merged": 1,
    "last": "2026-12-08T03:34:41Z"
   },
@@ -134,7 +134,7 @@
   {
    "repo": "corvus-gateway/corvus",
    "owner": "corvus-gateway",
-   "stars": 489,
+   "stars": 501,
    "merged": 9,
    "last": "2026-12-23T09:16:40Z"
   },
@@ -155,7 +155,7 @@
   {
    "repo": "argon-lab/argon",
    "owner": "argon-lab",
-   "stars": 186,
+   "stars": 187,
    "merged": 3,
    "last": "2026-12-13T15:21:10Z"
   },
