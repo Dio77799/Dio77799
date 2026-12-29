@@ -1,77 +1,84 @@
 {
- "updated": "2026-12-28",
- "contributions_year": 1444,
- "prs_opened": 128,
- "merged_upstream": 77,
- "open_upstream": 20,
+ "updated": "2026-12-29",
+ "contributions_year": 1451,
+ "prs_opened": 131,
+ "merged_upstream": 79,
+ "open_upstream": 21,
  "projects": [
   {
    "repo": "krahets/hello-algo",
    "owner": "krahets",
-   "stars": 133651,
+   "stars": 133661,
    "merged": 1,
    "last": "2026-11-23T17:26:35Z"
   },
   {
    "repo": "freeCodeCamp/devdocs",
    "owner": "freeCodeCamp",
-   "stars": 39764,
+   "stars": 39765,
    "merged": 1,
    "last": "2026-12-06T08:31:34Z"
   },
   {
    "repo": "OWASP/CheatSheetSeries",
    "owner": "OWASP",
-   "stars": 34678,
+   "stars": 34696,
    "merged": 1,
    "last": "2026-11-12T09:48:00Z"
   },
   {
    "repo": "ImranR98/Obtainium",
    "owner": "ImranR98",
-   "stars": 23199,
+   "stars": 23249,
    "merged": 1,
    "last": "2026-11-23T02:17:48Z"
   },
   {
    "repo": "k2-fsa/sherpa-onnx",
    "owner": "k2-fsa",
-   "stars": 16951,
+   "stars": 16979,
    "merged": 1,
    "last": "2026-12-03T03:29:10Z"
   },
   {
    "repo": "pytest-dev/pytest",
    "owner": "pytest-dev",
-   "stars": 15091,
+   "stars": 15107,
    "merged": 1,
    "last": "2026-11-28T19:31:31Z"
   },
   {
    "repo": "modem-dev/hunk",
    "owner": "modem-dev",
-   "stars": 10099,
+   "stars": 10106,
    "merged": 1,
    "last": "2026-12-27T16:20:10Z"
   },
   {
    "repo": "Kunzisoft/KeePassDX",
    "owner": "Kunzisoft",
-   "stars": 8002,
+   "stars": 8010,
    "merged": 1,
    "last": "2026-12-11T17:44:09Z"
   },
   {
+   "repo": "antfu/eslint-config",
+   "owner": "antfu",
+   "stars": 6280,
+   "merged": 1,
+   "last": "2026-12-29T08:35:33Z"
+  },
+  {
    "repo": "OWASP/Nettacker",
    "owner": "OWASP",
-   "stars": 5853,
+   "stars": 5854,
    "merged": 2,
    "last": "2026-11-12T12:35:28Z"
   },
   {
    "repo": "UKGovernmentBEIS/inspect_ai",
    "owner": "UKGovernmentBEIS",
-   "stars": 3694,
+   "stars": 3708,
    "merged": 2,
    "last": "2026-11-19T18:39:41Z"
   },
@@ -85,7 +92,7 @@
   {
    "repo": "CrossGL/crosstl",
    "owner": "CrossGL",
-   "stars": 2613,
+   "stars": 2608,
    "merged": 1,
    "last": "2026-11-21T18:52:06Z"
   },
@@ -120,14 +127,14 @@
   {
    "repo": "open-spaced-repetition/awesome-fsrs",
    "owner": "open-spaced-repetition",
-   "stars": 811,
+   "stars": 812,
    "merged": 1,
    "last": "2026-12-08T03:34:41Z"
   },
   {
    "repo": "oxynote/oxynote",
    "owner": "oxynote",
-   "stars": 768,
+   "stars": 769,
    "merged": 2,
    "last": "2026-12-21T20:33:02Z"
   },
@@ -141,14 +148,14 @@
   {
    "repo": "corvus-gateway/corvus",
    "owner": "corvus-gateway",
-   "stars": 528,
+   "stars": 548,
    "merged": 10,
    "last": "2026-12-28T05:47:18Z"
   },
   {
    "repo": "brekkylab/ailoy",
    "owner": "brekkylab",
-   "stars": 344,
+   "stars": 345,
    "merged": 2,
    "last": "2026-12-15T06:05:29Z"
   },
@@ -198,8 +205,8 @@
    "repo": "CommandLineCoding/Elephant",
    "owner": "CommandLineCoding",
    "stars": 16,
-   "merged": 4,
-   "last": "2026-12-25T08:11:34Z"
+   "merged": 5,
+   "last": "2026-12-28T16:48:51Z"
   },
   {
    "repo": "version-fox/vfox-python",
